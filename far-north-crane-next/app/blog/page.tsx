@@ -19,6 +19,11 @@ export const metadata: Metadata = {
 // Add each article here as it publishes.
 const articles = [
   {
+    href: "/blog/crane-services-commercial-build",
+    title:
+      "Crane Services on a Commercial Build: What Happens Before, During and After the Lift",
+  },
+  {
     href: "/blog/crane-certification-saskatchewan",
     title:
       "Crane Certification in Saskatchewan: What Operator Tickets Mean and How to Check Them",
