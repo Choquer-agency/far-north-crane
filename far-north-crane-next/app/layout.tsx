@@ -1,7 +1,6 @@
 import Script from "next/script";
 import "./globals.css";
 
-const GA_ID = "G-BLZ7NLV8LW";
 const GTM_ID = "GTM-5DXFQCZ";
 
 export default function RootLayout({
@@ -75,14 +74,7 @@ export default function RootLayout({
         />
         <Script src="/js/farnorthcrane.js" strategy="afterInteractive" />
 
-        {/* Analytics */}
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-          strategy="afterInteractive"
-        />
-        <Script id="ga-init" strategy="afterInteractive">
-          {`window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config','${GA_ID}',{'anonymize_ip':false});`}
-        </Script>
+        {/* Analytics (GA4 G-BLZ7NLV8LW is loaded via GTM-5DXFQCZ) */}
         <Script id="gtm-init" strategy="afterInteractive">
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}
         </Script>
