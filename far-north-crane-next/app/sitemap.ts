@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact",
     "/past-projects",
     "/blog",
+    "/commercial-site-jobs-saskatoon",
     "/heavy-equipment-transport-services-saskatoon",
     "/industrial-plant-maintenance-saskatoon",
     "/residential-and-commercial-crane-rentals-saskatoon",
