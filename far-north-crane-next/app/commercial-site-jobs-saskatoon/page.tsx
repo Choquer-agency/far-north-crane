@@ -145,7 +145,7 @@ function transform(html: string): string {
 }
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: title },
   description: desc,
   alternates: { canonical: url },
   openGraph: { title, description: desc, images: [og], type: "website" },
