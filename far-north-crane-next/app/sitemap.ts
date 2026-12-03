@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
 
-const base = "https://www.farnorthcrane.com";
+import { articles, extraPages } from "@/lib/articles";
 
-import { articles } from "@/lib/articles";
+const base = "https://www.farnorthcrane.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/heavy-equipment-transport-services-saskatoon",
     "/industrial-plant-maintenance-saskatoon",
     "/residential-and-commercial-crane-rentals-saskatoon",
+    ...extraPages,
   ].map((p) => ({ url: `${base}${p}` }));
 
   const latest = articles.map((a) => a.lastModified).sort().pop();
