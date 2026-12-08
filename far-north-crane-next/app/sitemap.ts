@@ -16,5 +16,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog/truck-cranes-vs-flatbed-hauling",
     "/blog/how-to-choose-a-crane-company",
     "/blog/crane-certification-saskatchewan",
+    "/blog/crane-hoisting-guide",
   ].map((p) => ({ url: `${base}${p}` }));
 }

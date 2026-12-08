@@ -29,6 +29,11 @@ const articles = [
       "How Long Can You Rent a Crane? A Saskatoon Guide to Rental Periods, Operators and Site Assessments",
   },
   {
+    href: "/blog/crane-hoisting-guide",
+    title:
+      "Crane Hoisting Explained: How a Heavy Lift Is Planned, Rigged and Finished Safely",
+  },
+  {
     href: "/blog/how-to-choose-a-crane-company",
     title: "How to Choose a Crane Company Near You: 8 Questions to Ask Before You Book",
   },
