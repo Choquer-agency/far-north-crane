@@ -37,6 +37,11 @@ const articles = [
     title:
       "Truck Cranes vs. Flatbed Hauling: Which Do You Need to Move Heavy Equipment?",
   },
+  {
+    href: "/blog/heavy-haul-trucking-companies",
+    title:
+      "Heavy Haul Trucking Companies: What to Check Before You Book a Machinery Move in Saskatchewan",
+  },
 ];
 
 const list = articles
