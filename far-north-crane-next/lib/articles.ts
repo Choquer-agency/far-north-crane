@@ -8,4 +8,5 @@ export const articles: { slug: string; lastModified: string }[] = [
   { slug: "truck-cranes-vs-flatbed-hauling", lastModified: "2026-11-19" },
   { slug: "how-to-choose-a-crane-company", lastModified: "2026-11-25" },
   { slug: "crane-certification-saskatchewan", lastModified: "2026-11-24" },
+  { slug: "crane-hoisting-guide", lastModified: "2026-12-09" },
 ];

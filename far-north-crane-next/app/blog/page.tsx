@@ -37,6 +37,11 @@ const articles = [
     title:
       "Truck Cranes vs. Flatbed Hauling: Which Do You Need to Move Heavy Equipment?",
   },
+  {
+    href: "/blog/crane-hoisting-guide",
+    title:
+      "Crane Hoisting Explained: How a Heavy Lift Is Planned, Rigged and Finished Safely",
+  },
 ];
 
 const list = articles
