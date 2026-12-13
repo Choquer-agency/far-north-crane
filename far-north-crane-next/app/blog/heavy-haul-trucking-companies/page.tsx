@@ -391,7 +391,14 @@ export const metadata: Metadata = {
   title,
   description: desc,
   alternates: { canonical: url },
-  openGraph: { title, description: desc, images: [og], type: "article" },
+  openGraph: {
+    title,
+    description: desc,
+    images: [og],
+    type: "article",
+    publishedTime: "2026-12-13",
+    modifiedTime: "2026-12-13",
+  },
   twitter: { card: "summary_large_image", title, description: desc, images: [og] },
 };
 
