@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import WebflowPage from "@/components/WebflowPage";
 
-const title = "Crane Construction Company in Saskatoon | Far North Crane";
+const title = "Crane Construction Company for Saskatoon Commercial Sites";
 const headline = "Crane Construction Company for Commercial Site Jobs in Saskatoon";
 const desc =
   "Saskatoon crane construction company for steel erection, structure and sign installs, handled start to finish with costs known up-front. Request a quote.";
