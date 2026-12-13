@@ -42,6 +42,11 @@ const articles = [
     title:
       "Crane Hoisting Explained: How a Heavy Lift Is Planned, Rigged and Finished Safely",
   },
+  {
+    href: "/blog/heavy-haul-trucking-companies",
+    title:
+      "Heavy Haul Trucking Companies: What to Check Before You Book a Machinery Move in Saskatchewan",
+  },
 ];
 
 const list = articles
