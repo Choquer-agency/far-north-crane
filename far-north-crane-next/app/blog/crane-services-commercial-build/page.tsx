@@ -174,7 +174,11 @@ function transform(html: string): string {
   const s = html.indexOf('<section class="section is--contact-pattern">');
   const e = html.indexOf('<section class="section is--footer">');
   if (s < 0 || e < 0) return html;
-  return html.slice(0, s) + article + html.slice(e);
+  // The navigation is borrowed from Contact. This article is a different page.
+  const navigation = (part: string) => part
+    .replaceAll('href="/contact" aria-current="page"', 'href="/contact"')
+    .replaceAll(' w--current"', '"');
+  return navigation(html.slice(0, s)) + article + navigation(html.slice(e));
 }
 
 export const metadata: Metadata = {

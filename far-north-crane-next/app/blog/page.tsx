@@ -73,7 +73,11 @@ const ld = {
 
 export default function Page() {
   const loaded = loadPage("past-projects.html");
-  const bodyHtml = loaded.bodyHtml.replace(
+  // The shared header and footer belong to Past Projects on the source page.
+  const frame = loaded.bodyHtml
+    .replaceAll('href="/past-projects" aria-current="page"', 'href="/past-projects"')
+    .replaceAll(' w--current"', '"');
+  const bodyHtml = frame.replace(
     /<header class="section">[\s\S]*?(?=<section class="section is--cta">)/,
     () => content
   );
