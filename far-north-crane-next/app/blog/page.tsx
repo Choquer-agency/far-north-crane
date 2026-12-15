@@ -42,6 +42,10 @@ const articles = [
     title:
       "Crane Hoisting Explained: How a Heavy Lift Is Planned, Rigged and Finished Safely",
   },
+  {
+    href: "/blog/crane-rental-cost-saskatoon",
+    title: "Crane Rental in Saskatoon: What Shapes the Cost of Your Quote",
+  },
 ];
 
 const list = articles
