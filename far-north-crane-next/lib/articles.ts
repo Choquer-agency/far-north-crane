@@ -1,7 +1,7 @@
 // Single source for the sitemap. Add an entry here when an article publishes.
 // lastModified = the article's own dateModified.
 // Non-article pages that publish later (e.g. "/commercial-site-jobs-saskatoon"). Add the path here on publish.
-export const extraPages: string[] = [];
+export const extraPages: string[] = ["/commercial-site-jobs-saskatoon"];
 
 export const articles: { slug: string; lastModified: string }[] = [
   { slug: "how-long-can-you-rent-a-crane", lastModified: "2026-11-25" },
